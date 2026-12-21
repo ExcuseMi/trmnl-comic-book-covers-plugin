@@ -3,7 +3,7 @@
 <!-- PLUGIN_STATS_START -->
 ## 🚀 TRMNL Plugin(s)
 
-*Last updated: 2026-12-20 11:44:06 UTC*
+*Last updated: 2026-12-21 14:28:16 UTC*
 
 
 ## <img src="assets/plugin-images/186430_icon.png" alt="Comic Book Covers icon" width="32"/> [Comic Book Covers](https://usetrmnl.com/recipes/186430)
@@ -18,7 +18,7 @@ Display random comic book covers on your TRMNL e-ink device using the  <strong><
 
 | Metric | Value |
 |--------|-------|
-| Installs | 35 |
+| Installs | 34 |
 | Forks | 0 |
 
 ---
